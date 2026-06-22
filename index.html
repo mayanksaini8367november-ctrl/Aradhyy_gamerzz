@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aradhyy_Gamerzz | Gaming Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for sleek gaming icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.jpg" alt="Aradhyy_Gamerzz Logo">
+                <span>Aradhyy_Gamerzz</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="analytics.html">Analytics</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Channel Banner Header -->
+    <header class="hero-banner" style="background-image: linear-gradient(rgba(0,0,0,0.6), #0f1115), url('images/banner.jpg');">
+        <div class="hero-content">
+            <div class="profile-wrapper">
+                <img src="img/logo.jpg" alt="Aradhyy_Gamerzz" class="profile-pic">
+            </div>
+            <h1>Aradhyy_Gamerzz</h1>
+            <p class="tagline"><i class="fab fa-discord"></i> Welcome to Aradhyy Gamerzz — the zone where gaming meets fun, chaos, and full-on madness!</p>
+            <div class="channel-stats">
+                <!-- Linked directly with your live counter tracker -->
+                <span><i class="fas fa-users"></i> <span id="hero-sub-counter">1,190</span> Subscribers</span>
+                <span><i class="fas fa-video"></i> 111+ Videos</span>
+            </div>
+            <a href="https://www.youtube.com/channel/UCKPZfPWaOHXidvLjE0pcQ4w" target="_blank" class="btn btn-primary">
+                <i class="fab fa-youtube"></i> Subscribe Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Sections -->
+    <main class="container">
+
+        <!-- Featured Video Section (Now playing your specific video!) -->
+        <section class="featured-section">
+            <h2 class="section-title"><i class="fas fa-star"></i> Featured Video</h2>
+            <div class="featured-grid">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/r2Jkb6kFkss?si=dAXCz30lY_DReS5Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="featured-info">
+                    <h3>Minecraft, But Every Chunk is Random! Ft. @pvpmaster-gamer...</h3>
+                    <p class="video-meta">112 views • 1 month ago</p>
+                    <p class="video-description">
+                        Today we are playing Minecraft, where the chunks are completely random and every step is a surprise! In this crazy Minecraft challenge, we have no idea what will happen next... Watch till the end to see if we survive this Minecraft madness!
+                    </p>
+                    <a href="https://www.youtube.com/watch?v=r2Jkb6kFkss" target="_blank" class="btn btn-secondary">Watch on YouTube</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Uploads / Showcase Grid -->
+        <section class="uploads-section">
+            <h2 class="section-title"><i class="fas fa-clock"></i> Most Viewed & Latest Uploads</h2>
+            <div class="card-grid">
+                <!-- Video Card 1 (Using your video thumbnail layout) -->
+                <div class="video-card">
+                    <div class="thumbnail-place">
+                        <img src="img/EMPZ.jpg" alt="Video Thumbnail">
+                        <span class="duration">12:54</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>ESCAPING MAD PIZZA MAKER #roblox </h4>
+                    </div>
+                </div>
+                <!-- Video Card 2 -->
+                <div class="video-card">
+                    <div class="thumbnail-place">
+                        <img src="img/lava.jpg" alt="Video Thumbnail">
+                        <span class="duration">8:25</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>🌋 The Floor is LAVA in Minecraft! 🔥 Can We Survive?</h4>
+                    </div>
+                </div>
+                <!-- Video Card 3 -->
+                <div class="video-card">
+                    <div class="thumbnail-place">
+                        <img src="img/poppy.jpg" alt="Video Thumbnail" href="https://www.youtube.com/channel/UCKPZfPWaOHXidvLjE0pcQ4w">
+                        <span class="duration">7:21</span>
+                    </div>
+                    <div class="card-body">
+                        <h4>Poppy Playtime Chapter 1 Gameplay: Thrills and Chills Overviewt</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Channel Section -->
+        <section id="about" class="about-section">
+            <h2 class="section-title"><i class="fas fa-user"></i> About Channel</h2>
+            <div class="about-box">
+                <p>Hey there! I am Aradhyy, a passionate creator delivering gaming videos packed with high energy, humor, and unique gaming milestones. Whether it is random chunk challenges in Minecraft, intense PvP battles, or collaborative squad streams, you will find it all here. Hit that subscribe button and become part of our growing community!</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+       
+<section id="contact" class="contact-section">
+    <h2 class="section-title"><i class="fas fa-envelope"></i> Get In Touch</h2>
+    
+     <!--We changed the action to use Web3Forms (A free service for static sites) -->
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        
+        <!--This hidden input holds your unique access key -->
+        <input type="hidden" name="access_key" value="cbc1d760-7e81-4763-a413-6412aca11dde">
+        
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message..." required></textarea>
+        
+        <!--Optional: Redirects back to your homepage after submitting -->
+        <input type="hidden" name="redirect" value="https://yourwebsite.com/index.html">
+
+        <!--Step 2: Get your Free Access Key --
+        Go to web3forms.com (it's completely free and requires no registration).
+        Enter your email address where you want to receive your gamer fan mail/business inquiries.
+        They will instantly email you a long code called an Access Key.
+        Replace YOUR_ACCESS_KEY_HERE in the HTML code above with that key.-->
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+</section>
+
+</main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Aradhyy_Gamerzz. All Rights Reserved.</p>
+        <div class="footer-socials">
+            <a href="https://www.youtube.com/channel/UCKPZfPWaOHXidvLjE0pcQ4w" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://discord.gg/FCnG5BCYHk"><i class="fab fa-discord"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

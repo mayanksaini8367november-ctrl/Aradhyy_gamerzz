@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard | Aradhyy_Gamerzz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/main.js"></script>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.jpg" alt="Aradhyy_Gamerzz Logo">
+                <span>Aradhyy_Gamerzz</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="analytics.html" class="active">Analytics</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container page-padding">
+        <h2 class="section-title"><i class="fas fa-chart-line"></i> Channel Analytics</h2>
+        <p style="color: #a0aec0; margin-bottom: 2rem;">Real-time performance metrics and subscriber milestone trackers.</p>
+
+        <!-- Live Counters Row -->
+<div class="analytics-grid">
+
+    <div class="stat-card">
+        <i class="fas fa-users card-icon"></i>
+        <h3>Subscribers</h3>
+        <div class="counter-value" id="sub-counter">Loading...</div>
+        <p class="stat-trend positive">
+            <i class="fas fa-arrow-up"></i> Live YouTube Data
+        </p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fas fa-eye card-icon"></i>
+        <h3>Total Channel Views</h3>
+        <div class="counter-value" id="views-counter">Loading...</div>
+        <p class="stat-trend positive">
+            <i class="fas fa-arrow-up"></i> Live YouTube Data
+        </p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fas fa-video card-icon"></i>
+        <h3>Total Uploads</h3>
+        <div class="counter-value" id="videos-counter">Loading...</div>
+        <p class="stat-trend">
+            Auto Updated
+        </p>
+    </div>
+
+</div> 
+        <!-- Future Chart Placeholder -->
+        <div class="chart-placeholder">
+    <h3><i class="fas fa-history"></i> Subscriber Growth History</h3>
+    <canvas id="subscriberChart"></canvas>
+</div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Aradhyy_Gamerzz. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+<!---->
